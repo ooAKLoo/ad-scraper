@@ -2,8 +2,11 @@
 .env
 *.env
 
-# Output data (may contain sensitive tokens)
-output/
+# Output — only ignore raw network captures (contain auth tokens)
+output/moj_deep_capture.json
+output/network_capture.json
+output/moj_videos.json
+output/.moj_tag_cache.json
 
 # Python
 __pycache__/
